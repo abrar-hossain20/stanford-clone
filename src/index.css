@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  font-family: "Google Sans Flex", sans-serif;
+}
+
+/* BrandBar */
+@layer components {
+  .brand-bar {
+    @apply relative inline-block py-3;
+  }
+
+  .brand-bar::before {
+    content: "";
+    @apply absolute top-0 left-1/2 w-full h-[3px] bg-white 
+           -translate-x-1/2 scale-x-0 origin-center 
+           transition-transform duration-300 ease-in-out;
+  }
+
+  .brand-bar:hover::before {
+    @apply scale-x-100;
+  }
+}
+
+/* navPrimary */
+@layer components {
+  .nav-link {
+    @apply relative inline-block py-3;
+  }
+
+  .nav-link::before {
+    content: "";
+    @apply absolute bottom-0 left-1/2 w-full h-[3px] bg-white 
+           -translate-x-1/2 scale-x-0 origin-center 
+           transition-transform duration-300 ease-in-out;
+  }
+
+  .nav-link:hover::before {
+    @apply scale-x-100;
+  }
+}
+
+
