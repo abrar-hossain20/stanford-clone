@@ -1,6 +1,6 @@
 const NavPrimary = () => {
   return (
-    <div className="mt-3">
+    <div className="hidden mt-3 md:block w-full mx-auto">
       <ul className="text-white flex gap-10 justify-center text-xl font-semibold items-center ">
         <li>
           <a href="https://www.stanford.edu/academics/" className="nav-link">

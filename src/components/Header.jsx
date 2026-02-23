@@ -10,8 +10,8 @@ const Header = () => {
       }}
     >
       <div>{/* false div needed for flex working */}</div>
-      <p className="text-white text-9xl font-serif">Stanford</p>
-      <button className="w-full text-white bg-red-700 text-2xl font-medium py-2 flex justify-center items-center gap-1">
+      <p className="text-white text-6xl md:text-9xl font-serif">Stanford</p>
+      <button className="w-full text-white bg-[#b1040e] text-2xl font-medium py-2 flex justify-center items-center gap-1">
         Explore Stanford <FaAngleDown />
       </button>
     </header>
