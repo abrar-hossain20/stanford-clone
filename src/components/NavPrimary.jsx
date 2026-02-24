@@ -1,7 +1,9 @@
-const NavPrimary = () => {
+const NavPrimary = ({ whiteBg }) => {
   return (
     <div className="hidden mt-3 md:block w-full mx-auto">
-      <ul className="text-white flex gap-10 justify-center text-xl font-semibold items-center ">
+      <ul
+        className={`flex gap-10 justify-center text-xl font-semibold items-center ${whiteBg ? "text-black" : "text-white"}`}
+      >
         <li>
           <a href="https://www.stanford.edu/academics/" className="nav-link">
             Academics
